@@ -1,0 +1,10 @@
+Welcome to the system log.
+Starting initialization...
+Everything looks fine until we see eval(base64_decode('aW5mZWN0ZWQ='));
+This line contains both 'eval' and the full string.
+Next we check a system command: system("rm -rf /") -- stay away!
+User tried to access GET /admin?login=root from 127.0.0.1.
+Some random noise here... bad_code_1 detected!
+And here is a tricky one: WDA_EXCLUDE should trigger both EXCLUDE and itself.
+Finally, the classic EICAR test: X5O!P%@AP[4\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*
+End of file.
